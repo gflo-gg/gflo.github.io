@@ -8,6 +8,12 @@
 </head>
 <body>
 
+  <!-- COPY OF RECORD: vault "gflo.gg H1 Content Pack (draft)" 2026-08-27, page 3 (Earning).
+       YouTube-only scope. Deliberately absent: CORE DUMP / channel-point conversion and
+       sub/raid/cheer rows — dormant Twitch surfaces; they return to this page only if Twitch does.
+       All values mirror the bank's cfg_* config (CNT-163) — re-verify against live config at
+       publish time; this page is the published mirror, not a contract. -->
+
   <nav>
     <a href="index.html" class="nav-brand">GFLO<span class="cursor"></span></a>
     <ul class="nav-links">
@@ -23,13 +29,13 @@
 
     <!-- HERO -->
     <header class="hero">
-      <div class="boot-line">MODULE: <span>GFLO_BANK</span> — LEDGER MOUNTED // STATUS: <span>ONLINE</span></div>
+      <div class="boot-line">G:\GFLO&gt; <span>cat earning.rates</span> — LEDGER MOUNTED // STATUS: <span>ONLINE</span></div>
       <h1 class="hero-title">GFLO_BANK</h1>
       <div class="hero-tagline">Every process earns. <em>Nothing cashes out.</em></div>
       <div class="corner-info">
         CURRENCY: CORES<br>
         LEDGER: PERSISTENT<br>
-        EXCHANGE_RATE: CLASSIFIED<br>
+        PLATFORM: YOUTUBE LIVE<br>
         CASH_VALUE: NULL
       </div>
     </header>
@@ -39,7 +45,7 @@
       <div class="section-label">// 01 — currency</div>
       <h2>CORES</h2>
       <div class="concept-block">
-        Cores are the currency of this system. You earn them by being here — watching, chatting, subscribing, raiding — on Twitch and YouTube alike. One viewer, one balance.<br><br>
+        Cores are the currency of this system. You earn them by being here — watching the live, hanging in chat. One viewer, one balance.<br><br>
         Spend them on games in chat, influence over the stream, and — in a future patch — ripping virtual card packs. Cores have no cash value, cannot be bought, and cannot be sold. The only way to get them is to run the process. See <a href="rules.html" style="color:var(--red);">RULES.TXT</a> for the fine print.
       </div>
     </section>
@@ -49,49 +55,37 @@
       <div class="section-label">// 02 — faucets</div>
       <h2>EARNING</h2>
       <table>
-        <tr><th>Process</th><th>Payout</th><th>Notes</th></tr>
-        <tr><td>WATCH</td><td>+10 Cores / 5 min</td><td>Passive accrual while you're present in stream chat (Twitch or YouTube Live).</td></tr>
-        <tr><td>CHAT</td><td>+2 Cores</td><td>Per message, rate-limited. Spam doesn't pay. Literally.</td></tr>
-        <tr><td>FIRST_BOOT</td><td>+100 Cores</td><td>First-ever message in the channel. Welcome to the system.</td></tr>
-        <tr><td>SUB / RESUB</td><td>+500 Cores</td><td>Twitch subscription or resub.</td></tr>
-        <tr><td>GIFT_SUB</td><td>+500 Cores</td><td>Per sub gifted. Generosity is logged.</td></tr>
-        <tr><td>RAID</td><td>+200 Cores</td><td>Bring your people. The system notices.</td></tr>
-        <tr><td>CHEER</td><td>+100 Cores / 100 bits</td><td>Twitch bits.</td></tr>
-        <tr><td>MEMBER</td><td>+500 Cores</td><td>YouTube membership.</td></tr>
-        <tr><td>SUPERCHAT</td><td>+100 Cores / $1</td><td>YouTube superchat.</td></tr>
-        <tr><td>CODE_DROP</td><td>varies</td><td>Redeem codes hidden in videos. Watch closely. They expire.</td></tr>
+        <tr><th>How</th><th>Cores</th><th>Notes</th></tr>
+        <tr><td>WATCH</td><td><span style="color:var(--red-bright);">+10</span> per 5-minute tick (~120/hr)</td><td>While "present": chatted within the last 15 min.</td></tr>
+        <tr><td>CHAT</td><td><span style="color:var(--red-bright);">+2</span> per message</td><td>60s cooldown per person — spam earns nothing. Literally.</td></tr>
+        <tr><td>FIRST_BOOT</td><td><span style="color:var(--red-bright);">+100</span></td><td>First chat of the stream — first words bonus.</td></tr>
+        <tr><td>SUPERCHAT</td><td><span style="color:var(--red-bright);">+100</span> per USD</td><td>Celebration faucet.</td></tr>
+        <tr><td>MEMBER / GIFT</td><td><span style="color:var(--red-bright);">+500</span> each</td><td>Membership or gift membership — celebration faucet.</td></tr>
+        <tr><td>CODE_DROP</td><td>varies per code</td><td>Spoken mid-stream or mid-video; claim limits + expiry per code.</td></tr>
       </table>
-      <p style="margin-top:12px;color:var(--text-dim);font-size:11px;">// Rates shown are launch values. The ledger is live-tuned for balance — this page syncs automatically when rates change.</p>
+      <p style="margin-top:12px;color:var(--text-dim);font-size:11px;">// Every number here is config-driven and subject to tuning. This page is the published mirror of the live rates, not a contract.</p>
+    </section>
+
+    <!-- EXPLAINERS -->
+    <section>
+      <div class="section-label">// 03 — how it actually works</div>
+      <h2>READ BEFORE FARMING</h2>
+      <div class="concept-block">
+        <span style="color:var(--red-bright);">PRESENCE, NOT ENGAGEMENT.</span> Cores reward being there. Likes, comments, and subs are never paid — platform rules, and ours.<br><br>
+        <span style="color:var(--red-bright);">CODE DROPS</span> double as "did you catch it" moments: one code, said out loud, first-come until it caps.<br><br>
+        <span style="color:var(--red-bright);">EVENTS EARN MORE.</span> Scheduled events run <span style="color:var(--red-bright);">2&times; watch-time accrual</span> — announced per event in Discord. Multiplier is config-driven and tunable per event.<br><br>
+        <span style="color:var(--red-bright);">EVERYTHING IS CONFIG.</span> Rates live in the bank's config and get tuned; this page updates when rates change.
+      </div>
     </section>
 
     <hr class="divider">
-
-    <!-- CHANNEL POINT CONVERSION -->
-    <section>
-      <div class="section-label">// 03 — memory transfer</div>
-      <h2>CHANNEL POINT CONVERSION</h2>
-      <p>Twitch Channel Points are trapped on Twitch. Cores aren't. Flush one into the other — one direction only.</p>
-      <div class="grid-2" style="margin-top:16px;">
-        <div class="card">
-          <div class="card-label">Redemption_01</div>
-          <div class="card-title">CORE DUMP</div>
-          <div class="card-desc">5,000 Channel Points &rarr; <span style="color:var(--red-bright);">500 Cores</span>. The standard flush.</div>
-        </div>
-        <div class="card">
-          <div class="card-label">Redemption_02</div>
-          <div class="card-title">CORE DUMP XL</div>
-          <div class="card-desc">25,000 Channel Points &rarr; <span style="color:var(--red-bright);">3,000 Cores</span>. Full memory flush — 20% bulk bonus for hoarders with discipline.</div>
-        </div>
-      </div>
-      <p style="margin-top:12px;color:var(--text-dim);font-size:11px;">// Conversion is one-way. Cores never convert back to Channel Points, currency, or anything else. That's the point.</p>
-    </section>
 
     <!-- LEADERBOARD -->
     <section>
       <div class="section-label">// 04 — task manager</div>
       <h2>TASK MANAGER</h2>
       <div class="lore-block">
-        The public leaderboard mounts here — top 50 Core holders, synced automatically from the ledger. If you'd rather not appear on it, run <span style="font-style:normal;color:var(--red);">!optout</span> in chat. Details in RULES.TXT.<br><br>
+        The public leaderboard mounts here — top 50 Cores holders, display names only, synced from the ledger. If you'd rather not appear on it, run <span style="font-style:normal;color:var(--red);">!optout</span> in chat (<span style="font-style:normal;color:var(--red);">!optin</span> reverses). Details in RULES.TXT.<br><br>
         STATUS: SYNC PENDING. The economy goes live on stream first; the board comes online shortly after.
       </div>
     </section>
@@ -104,7 +98,7 @@
         <div class="card">
           <div class="card-label">Scheduled</div>
           <div class="card-title">Discord Bank</div>
-          <div class="card-desc">Link your Twitch/YouTube identity to Discord. Wallet, daily /boot, shop — the Package Manager opens.</div>
+          <div class="card-desc">Link your YouTube identity to Discord. Wallet, daily /boot, shop — the Package Manager opens.</div>
         </div>
         <div class="card">
           <div class="card-label">Scheduled</div>

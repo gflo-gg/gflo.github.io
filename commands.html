@@ -8,6 +8,10 @@
 </head>
 <body>
 
+  <!-- COPY OF RECORD: vault "gflo.gg H1 Content Pack (draft)" 2026-08-27, page 2.
+       YouTube-only scope (2026-08-24 platform decision). CORE DUMP rows removed —
+       dormant Twitch surface, returns only if Twitch does. -->
+
   <nav>
     <a href="index.html" class="nav-brand">GFLO<span class="cursor"></span></a>
     <ul class="nav-links">
@@ -23,12 +27,12 @@
 
     <!-- HERO -->
     <header class="hero">
-      <div class="boot-line">MODULE: <span>MAN_PAGES</span> — MANUAL LOADED // SCOPE: <span>TWITCH + YOUTUBE LIVE</span></div>
+      <div class="boot-line">G:\GFLO&gt; <span>man commands</span> — MANUAL LOADED // SCOPE: <span>YOUTUBE LIVE</span></div>
       <h1 class="hero-title">COMMANDS</h1>
       <div class="hero-tagline">Type it in chat. <em>The system responds.</em></div>
       <div class="corner-info">
         INTERFACE: CHAT<br>
-        PLATFORMS: TTV / YT<br>
+        PLATFORM: YOUTUBE LIVE<br>
         PERMISSIONS: EVERYONE<br>
         EXCEPTIONS: NOTED
       </div>
@@ -36,75 +40,82 @@
 
     <!-- LIVE COMMANDS -->
     <section>
-      <div class="section-label">// 01 — executable now</div>
+      <div class="section-label">// 01 — executable now (youtube live chat, during streams)</div>
       <h2>LIVE COMMANDS</h2>
       <table>
         <tr><th>Command</th><th>Syntax</th><th>Effect</th><th>Cooldown</th></tr>
         <tr>
           <td>!wallet</td>
           <td>!wallet</td>
-          <td>Your Core balance ("Disk Usage"). Alias: <span style="color:var(--red);">!cores</span></td>
+          <td>Your Cores balance ("Disk Usage"). Alias: <span style="color:var(--red);">!cores</span></td>
           <td>5s</td>
         </tr>
         <tr>
           <td>!top</td>
           <td>!top</td>
-          <td>Task Manager — the top 5 Core holders, live in chat.</td>
+          <td>Task Manager — the top 5 Cores holders, live in chat.</td>
           <td>30s global</td>
         </tr>
         <tr>
           <td>!gamble</td>
           <td>!gamble &lt;amount | all&gt;</td>
-          <td>Overclock attempt. Win: 2&times; your wager. Lose: SEGMENTATION FAULT. Wager 10&ndash;5,000 Cores.</td>
+          <td>Overclock attempt. 45% win chance — double or nothing. Stake 10&ndash;5,000 Cores.</td>
           <td>30s per user</td>
         </tr>
         <tr>
-          <td>CORE DUMP</td>
-          <td>channel point redemption</td>
-          <td>5,000 Channel Points &rarr; 500 Cores. One-way. See <a href="economy.html" style="color:var(--red);">ECONOMY</a>.</td>
-          <td>&mdash;</td>
+          <td>!optout</td>
+          <td>!optout</td>
+          <td>Drop your handle from every public gflo.gg surface at the next sync. Reversible, no penalty.</td>
+          <td>5s</td>
         </tr>
         <tr>
-          <td>CORE DUMP XL</td>
-          <td>channel point redemption</td>
-          <td>25,000 Channel Points &rarr; 3,000 Cores. Bulk bonus included.</td>
-          <td>&mdash;</td>
+          <td>!optin</td>
+          <td>!optin</td>
+          <td>Opt back in. Your handle returns at the next sync.</td>
+          <td>5s</td>
         </tr>
+      </table>
+      <p style="margin-top:12px;color:var(--text-dim);font-size:11px;">// Earning happens passively while these run — see the <a href="economy.html" style="color:var(--red);">ECONOMY</a> page.</p>
+    </section>
+
+    <!-- MOD COMMANDS -->
+    <section>
+      <div class="section-label">// 02 — elevated privileges</div>
+      <h2>MOD COMMANDS <span class="pill">MODS ONLY</span></h2>
+      <table>
+        <tr><th>Command</th><th>Syntax</th><th>Effect</th></tr>
         <tr>
           <td>!give</td>
           <td>!give &lt;user&gt; &lt;amount&gt;</td>
-          <td>Grant Cores. <span class="pill">MODS ONLY</span> Every grant is logged. Yes, logged.</td>
-          <td>&mdash;</td>
+          <td>Grant Cores. Requires root. Every grant is logged. Yes, logged.</td>
         </tr>
       </table>
     </section>
 
     <hr class="divider">
 
-    <!-- SCHEDULED -->
+    <!-- ARRIVES WITH THE BANK -->
     <section>
-      <div class="section-label">// 02 — scheduled processes</div>
-      <h2>SCHEDULED</h2>
-      <p>Compiling. These ship with the Discord Bank and later patches — syntax subject to change until release.</p>
+      <div class="section-label">// 03 — scheduled processes</div>
+      <h2>ARRIVES WITH THE BANK</h2>
+      <p>These ship with the Discord Bank — syntax subject to change until release. No dates promised; the bank ships when it ships.</p>
       <table>
-        <tr><th>Command</th><th>Where</th><th>Effect</th></tr>
-        <tr><td>!optout</td><td>chat</td><td>Remove your name from the public leaderboard on this site. Takes effect at the next sync.</td></tr>
-        <tr><td>/link</td><td>Discord</td><td>Tie your Twitch / YouTube identity to Discord. One viewer, one balance, everywhere.</td></tr>
-        <tr><td>/wallet</td><td>Discord</td><td>Disk Usage, but in Discord.</td></tr>
-        <tr><td>/boot</td><td>Discord</td><td>Daily check-in. Streak bonuses for consistent uptime.</td></tr>
-        <tr><td>/redeem</td><td>Discord</td><td>Claim a code drop from a video. Codes expire and have claim caps — speed matters.</td></tr>
-        <tr><td>/rip</td><td>Discord</td><td>Spend Cores. Open packs. Regret nothing.</td></tr>
-        <tr><td>/binder</td><td>Discord</td><td>Your collection, completion %, and set rewards.</td></tr>
-        <tr><td>/trade</td><td>Discord</td><td>Escrowed card trades with other operators. No scams possible. We checked.</td></tr>
+        <tr><th>Command</th><th>Where</th><th>What it will do</th></tr>
+        <tr><td>/wallet</td><td>Discord</td><td>Balance, in Discord, private.</td></tr>
+        <tr><td>/boot</td><td>Discord</td><td>Daily check-in credit.</td></tr>
+        <tr><td>/redeem</td><td>Discord</td><td>Claim a code drop. Codes expire and have claim caps — speed matters.</td></tr>
+        <tr><td>/top</td><td>Discord</td><td>Leaderboard.</td></tr>
+        <tr><td>/link</td><td>Discord</td><td>Tie your YouTube identity to your Discord — one balance everywhere.</td></tr>
+        <tr><td>/rip, /binder, /trade</td><td>Discord</td><td>The TCG layer — packs, collection, trading (later still).</td></tr>
       </table>
     </section>
 
     <!-- NOTES -->
     <section>
-      <div class="section-label">// 03 — footnotes</div>
+      <div class="section-label">// 04 — footnotes</div>
       <h2>RUNTIME NOTES</h2>
       <div class="concept-block">
-        Commands work in Twitch chat and YouTube live chat. Balances are per-platform until the Discord Bank ships /link — after that, one merged balance follows you everywhere. Earning happens automatically while you watch; commands are just how you check, spend, and gamble it. Rate limits exist so the economy stays an economy.
+        Commands run in YouTube live chat during streams. Earning happens automatically while you watch; commands are just how you check, spend, and gamble it. When the Discord Bank ships /link, one merged balance follows you everywhere. Rate limits exist so the economy stays an economy.
       </div>
     </section>
 
